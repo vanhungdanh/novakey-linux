@@ -31,7 +31,7 @@ wget -qO- https://raw.githubusercontent.com/vanhungdanh/novakey-linux/main/insta
 
 ## Dùng
 
-- Chọn **NovaKey** ở góc trên bên phải (hoặc Super+Space). Góc đó hiện chữ **đ** khi gõ tiếng Việt, **d** khi gõ tiếng Anh.
+- Chọn **NovaKey** ở góc trên bên phải (hoặc Super+Space). Góc đó hiện chữ **đ** khi gõ tiếng Việt, **đ gạch chéo** khi gõ tiếng Anh. Thích chữ **vi** hơn thì chọn trong bảng NovaKey, mục Giao diện.
 - Ctrl+Shift: đổi Việt/Anh.
 - Mở ứng dụng **NovaKey** (icon đỏ chữ đ) để vào bảng điều khiển: cách gõ, gõ tắt, cài đặt, giao diện.
 - Chưa thấy NovaKey thì khởi động lại máy.
