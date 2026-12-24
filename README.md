@@ -20,32 +20,25 @@ Chụp trên Ubuntu 22.04.
 
 ## Cài
 
-Mở Terminal (Ctrl+Alt+T), dán từng lệnh rồi Enter:
+1. Mở Terminal (Ctrl+Alt+T), dán lệnh này rồi Enter:
 
 ```bash
-cd /tmp && wget -O novakey.deb https://github.com/vanhungdanh/novakey-linux/releases/latest/download/novakey_1.0_amd64.deb
+wget -qO- https://raw.githubusercontent.com/vanhungdanh/novakey-linux/main/install.sh | bash
 ```
 
-```bash
-sudo apt update && sudo apt install -y ./novakey.deb
-```
-
-```bash
-novakey-setup
-```
-
-`sudo` sẽ hỏi mật khẩu máy. Lúc gõ mật khẩu màn hình không hiện gì, cứ gõ rồi Enter.
+2. Máy hỏi mật khẩu thì gõ mật khẩu máy. Lúc gõ màn hình không hiện gì, cứ gõ rồi Enter.
+3. Thấy dòng **Đã thêm NovaKey** thì **đăng xuất rồi đăng nhập lại**.
 
 ## Dùng
 
 - Chọn **NovaKey** ở góc trên bên phải (hoặc Super+Space). Góc đó hiện chữ **đ** khi gõ tiếng Việt, **d** khi gõ tiếng Anh.
 - Ctrl+Shift: đổi Việt/Anh.
 - Mở ứng dụng **NovaKey** (icon đỏ chữ đ) để vào bảng điều khiển: cách gõ, gõ tắt, cài đặt, giao diện.
-- Chưa thấy NovaKey thì đăng xuất rồi đăng nhập lại.
+- Chưa thấy NovaKey thì khởi động lại máy.
 
 ## Cập nhật
 
-Chạy lại đúng ba lệnh cài ở trên.
+Chạy lại đúng lệnh cài ở trên, rồi đăng xuất và đăng nhập lại.
 
 ## Quyền riêng tư
 
