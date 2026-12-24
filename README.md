@@ -1,6 +1,6 @@
-# NovaKey cho Ubuntu
+# Gõ tiếng Việt cho Linux
 
-Bộ gõ tiếng Việt Telex. Dành cho Ubuntu 22.04 trở lên, máy chip Intel/AMD.
+NovaKey là bộ gõ tiếng Việt kiểu Telex cho Linux. Bản hiện nay cài trên Ubuntu 22.04 trở lên, máy chip Intel/AMD.
 
 ## Hình ảnh
 
