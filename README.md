@@ -38,11 +38,13 @@ wget -qO- https://raw.githubusercontent.com/vanhungdanh/novakey-linux/main/insta
 
 ## Cập nhật
 
-Chạy lại đúng lệnh cài ở trên, rồi đăng xuất và đăng nhập lại.
+Mở bảng **NovaKey**, vào **Cài đặt**, bấm **Cập nhật**. Máy hỏi mật khẩu một lần, xong thì đăng xuất rồi đăng nhập lại.
+
+Bản từ 1.0 (6) trở về trước chưa có nút này: chạy lại lệnh cài ở trên một lần.
 
 ## Quyền riêng tư
 
-- NovaKey không gửi gì lên mạng.
+- NovaKey không gửi chữ bạn gõ đi đâu. Nó chỉ vào mạng khi bạn bấm **Cập nhật**, để tải bản mới từ GitHub.
 - Không lưu chữ bạn gõ. Trên máy chỉ có cài đặt (gồm câu mẫu nếu bạn tự nhập), bảng gõ tắt bạn đặt, và ba con số đếm (số chữ, số lần tự sửa, số lần trả lại), ở `~/.config/novakey/`.
 
 ## Báo lỗi
