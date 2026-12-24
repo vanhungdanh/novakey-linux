@@ -22,10 +22,14 @@ novakey-setup
 
 ## Dùng
 
-- Chọn **VI** ở góc trên bên phải (hoặc Super+Space).
+- Chọn **NovaKey** ở góc trên bên phải (hoặc Super+Space). Góc đó hiện chữ **đ** khi gõ tiếng Việt, **d** khi gõ tiếng Anh.
 - Ctrl+Shift: đổi Việt/Anh.
-- Tùy chọn (kiểu đặt dấu, kiểm tra chính tả, gõ tắt) nằm trong menu đó.
+- Mở ứng dụng **NovaKey** (icon đỏ chữ đ) để vào bảng điều khiển: cách gõ, gõ tắt, cài đặt, giao diện.
 - Chưa thấy NovaKey thì đăng xuất rồi đăng nhập lại.
+
+## Cập nhật
+
+Chạy lại đúng ba lệnh cài ở trên.
 
 ## Gỡ
 
