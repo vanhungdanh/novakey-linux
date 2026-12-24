@@ -16,8 +16,6 @@ Chụp trên Ubuntu 22.04.
 
 ![Giao diện tối](hinh/toi.png)
 
-![Màn hình chào](hinh/chao-mung.png)
-
 ## Cài
 
 1. Mở Terminal (Ctrl+Alt+T), dán lệnh này rồi Enter:
@@ -63,6 +61,17 @@ dpkg -s novakey | grep Version; lsb_release -ds; echo $XDG_SESSION_TYPE
 
 ## Gỡ
 
+1. Mở **Cài đặt** (Settings) của Ubuntu, vào **Bàn phím** (Keyboard), mục **Nguồn nhập** (Input Sources). Bấm dấu ba chấm cạnh NovaKey, chọn **Xóa** (Remove).
+2. Mở Terminal (Ctrl+Alt+T), dán lệnh này rồi Enter. Máy hỏi mật khẩu thì gõ mật khẩu máy.
+
 ```bash
-sudo apt remove novakey
+sudo apt remove -y novakey
 ```
+
+3. Muốn xóa luôn cài đặt và bảng gõ tắt của bạn thì chạy thêm lệnh này. Xóa rồi không lấy lại được. Định cài lại sau này thì bỏ qua bước này.
+
+```bash
+rm -rf ~/.config/novakey
+```
+
+4. Đăng xuất rồi đăng nhập lại.
