@@ -1,6 +1,4 @@
 #!/bin/bash
-# Installs or updates NovaKey on Ubuntu:
-#   wget -qO- https://raw.githubusercontent.com/vanhungdanh/novakey-linux/main/install.sh | bash
 main() {
     set -e
     local url="${NOVAKEY_URL:-https://github.com/vanhungdanh/novakey-linux/releases/latest/download/novakey_1.0_amd64.deb}"
@@ -17,7 +15,6 @@ main() {
     wget -q --timeout=30 --tries=3 -O "$folder/novakey.deb" "$url" || { echo "Không tải được. Kiểm tra mạng rồi chạy lại."; exit 1; }
     chmod 644 "$folder/novakey.deb"
     echo "2/3 Cài đặt (máy hỏi mật khẩu, lúc gõ không hiện gì)..."
-    # A broken third-party repository must not stop the installation.
     sudo apt-get update -qq || true
     sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=300 install -y "$folder/novakey.deb"
     echo "3/3 Thêm vào danh sách bàn phím..."
